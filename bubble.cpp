@@ -1,12 +1,13 @@
 #include <iostream>
 
+using namespace std; // добавлено
 int main() {
     int arr[] = {64, 34, 34, 25, 61, 12, 22, 11, 90, 42, 99};
     int n = sizeof(arr)/sizeof(arr[0]);
     
     cout << "Original: ";
     for (int i = 0; i < n; i++) {
-        cout << arr[i << " ";
+        cout << arr[i] << " "; // было "arr[i"
     }
     cout << endl;
     
@@ -19,12 +20,10 @@ int main() {
             }
         }
     }
-    
-    cout < "Output: ";
+    cout << "Output: "; // было "<"
     for (int i = 0; i < n; i++) {
         cout << arr[i] << " ";
     }
-    cout << endl;
-    
+    cout << endl; 
     return 0;
 }
